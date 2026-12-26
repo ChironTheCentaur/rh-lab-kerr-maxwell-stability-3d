@@ -1,0 +1,38 @@
+{
+  "challenge_module": "Palomar.Challenge",
+  "solution_module": "Palomar.Solution",
+  "theorem_names": [
+    "KerrMaxwellCalderon3DChallenge.kerr_maxwell_log_stability_3d",
+    "KerrMaxwellCalderon3DChallenge.kerr_maxwell_small_data_wellposed_3d",
+    "KerrMaxwellCalderon3DChallenge.kerr_maxwell_distinct_pair_nonvacuous_3d"
+  ],
+  "definition_names": [
+    "KerrMaxwellCalderon3DChallenge.R3",
+    "KerrMaxwellCalderon3DChallenge.VF",
+    "KerrMaxwellCalderon3DChallenge.cubeQ",
+    "KerrMaxwellCalderon3DChallenge.cubeQc",
+    "KerrMaxwellCalderon3DChallenge.cubeK",
+    "KerrMaxwellCalderon3DChallenge.pd",
+    "KerrMaxwellCalderon3DChallenge.lap",
+    "KerrMaxwellCalderon3DChallenge.pdC",
+    "KerrMaxwellCalderon3DChallenge.pdWC",
+    "KerrMaxwellCalderon3DChallenge.curlW",
+    "KerrMaxwellCalderon3DChallenge.curlG",
+    "KerrMaxwellCalderon3DChallenge.nsq",
+    "KerrMaxwellCalderon3DChallenge.KClass",
+    "KerrMaxwellCalderon3DChallenge.IsMaxData",
+    "KerrMaxwellCalderon3DChallenge.C4LeV",
+    "KerrMaxwellCalderon3DChallenge.pecCoeff",
+    "KerrMaxwellCalderon3DChallenge.n1Norm",
+    "KerrMaxwellCalderon3DChallenge.W2PNormLe",
+    "KerrMaxwellCalderon3DChallenge.IsSmallSolK",
+    "KerrMaxwellCalderon3DChallenge.tanCurlSq",
+    "KerrMaxwellCalderon3DChallenge.KDataClose"
+  ],
+  "permitted_axioms": [
+    "propext",
+    "Quot.sound",
+    "Classical.choice"
+  ],
+  "enable_nanoda": true
+}

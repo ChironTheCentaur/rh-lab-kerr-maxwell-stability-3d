@@ -1,0 +1,3 @@
+#print axioms KerrMaxwellCalderon3DChallenge.kerr_maxwell_log_stability_3d
+#print axioms KerrMaxwellCalderon3DChallenge.kerr_maxwell_small_data_wellposed_3d
+#print axioms KerrMaxwellCalderon3DChallenge.kerr_maxwell_distinct_pair_nonvacuous_3d

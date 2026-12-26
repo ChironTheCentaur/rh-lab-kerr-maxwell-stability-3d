@@ -1,0 +1,19 @@
+{
+  "title": "3D Nonlinear Time-Harmonic Kerr-Maxwell Logarithmic Stability (Lean 4.36.0)",
+  "upload_type": "software",
+  "description": "Standalone 32-module Lean 4.36.0 + Mathlib formalization of O((log(1/delta))^(-4)) L^2 stability for the Kerr coefficient q(x) in 3D nonlinear time-harmonic Maxwell equations on the PEC cube (0, pi)^3, plus small-data well-posedness and distinct-q non-vacuity witness.",
+  "creators": [
+    {
+      "name": "Niedzielski, Skyler"
+    }
+  ],
+  "license": "apache-2.0",
+  "keywords": [
+    "Lean 4",
+    "Maxwell equations",
+    "Kerr nonlinearity",
+    "inverse boundary value problem",
+    "logarithmic stability",
+    "Calderon problem"
+  ]
+}
