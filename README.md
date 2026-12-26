@@ -10,7 +10,7 @@ from small-data boundary tangential-curl (`ν × ∇ × E`) `L²(∂Q)` measurem
 2. **`kerr_maxwell_small_data_wellposed_3d`**: Small-data PEC forward `C²(Q̄)` existence AND uniqueness on `Q̄`, certifying that the nonlinear tangential-curl impedance map is genuinely well-defined.
 3. **`kerr_maxwell_distinct_pair_nonvacuous_3d`**: Strong non-vacuity witness — for any `r₁ > 0`, exhibits `0 < ρ₀, r₀ ≤ r₁` such that for every `δ > 0`, there exist **distinct `q ≠ q'`** in `𝒦(a, M)` satisfying `KDataClose k ρ₀ r₀ δ q q'`.
 
-> **Scope notes:** `q` is real (lossless), `C⁴`, supported in `[a, π - a]³` with `‖Δ q‖, ‖Δ ∂ⱼ q‖, ‖Δ ∂ᵢ∂ⱼ q‖ ≤ M` in `L²`; `k² ∈ ℤ + 1/2`; Dirichlet data are small entire `C⁴` Maxwell fields `v` measured in `C⁴(Q̄)`; `C` is explicit while `δ₀ > 0` is existential.
+> **Scope notes:** `q` is real (lossless), `C⁴`, supported in `[a, π - a]³` with `‖Δ q‖, ‖Δ ∂ⱼ q‖, ‖Δ ∂ᵢ∂ⱼ q‖ ≤ M` in `L²`; `k² ∈ ℤ + 1/2`; input excitations `v` are entire `C⁴` linear Maxwell fields measured in `C⁴(Q̄)` and small solutions require `u - v` in the `r₀`-ball of the weighted PEC-parity Fourier Wiener algebra `W^{2,𝒫}` (`W2PNormLe`); in `Palomar/Challenge.lean`, `C > 0`, `r₁ > 0`, and `0 < δ₀ < 1` are existentially quantified uniformly over `𝒦(a, M)` (with explicit proof witness `C = √(1 + 36 M²) (40 π)⁴`, independent of `ρ₀, r₀`).
 
 ## Verification
 
